@@ -5,7 +5,11 @@
 > *Disclaimer: This is an academic research and software engineering project, not medical advice. All patient and hospital records in the deployed prototype are synthetic.*
 
 ---
+# Climate-Informed Predict-and-Optimize for Perishable Blood Supply Chains
 
+**Live Deployed Module (Dengue Triage & Hospital Referral Portal):** [https://your-deployed-link.com](https://dengue-triage-hospital-referral-portal-506787533076.asia-southeast1.run.app/login)  
+> **Scope Note:** The live deployment currently implements the deterministic WHO/DGHS Dengue Triage & Hospital Referral layer (Node.js + PostgreSQL, synthetic data only). The climate-lagged forecasting (`LightGBM`), 5-day FEFO platelet optimization, and `SimPy` simulation components are the active next stages.
+> 
 ## 1. Research Motivation & Problem Statement
 
 In low- and middle-income countries (LMICs) such as Bangladesh, climate-driven dengue outbreaks routinely push urban and peri-urban healthcare systems to the brink of collapse. However, clinical mortality and system failure rarely stem from disease severity alone; they are driven by **systemic implementation gaps**:
@@ -80,7 +84,3 @@ Building directly on the deployed Node.js/PostgreSQL foundation, the next steps 
 4. **Discrete-Event Simulation (`SimPy`) & Ablation Studies:** Run large-scale benchmarking against the four baselines and conduct sensitivity/ablation studies on climate lags, surge intensity, and urban traffic delays.
 
 ---
-
-## 6. Target Publication Venues
-
-This work is being structured for submission to applied AI and Operations Research venues focusing on healthcare systems and social impact, such as **AAAI (AI for Social Impact)**, **IJCAI (AI for Good)**, *Health Care Management Science*, or *Computers & Industrial Engineering*.
