@@ -1,0 +1,6 @@
+{
+  "name": "Dengue Triage & Hospital Referral Portal",
+  "description": "Clinical dengue triage decision support and hospital referral routing portal for community health workers and hospital staff in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
