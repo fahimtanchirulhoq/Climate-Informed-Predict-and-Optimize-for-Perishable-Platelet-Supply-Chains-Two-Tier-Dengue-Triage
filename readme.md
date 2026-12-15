@@ -5,7 +5,6 @@
 > *Disclaimer: This is an academic research and software engineering project, not medical advice. All patient and hospital records in the deployed prototype are synthetic.*
 
 ---
-# Climate-Informed Predict-and-Optimize for Perishable Blood Supply Chains
 
 **Live Deployed Module (Dengue Triage & Hospital Referral Portal):** [https://your-deployed-link.com](https://dengue-triage-hospital-referral-portal-506787533076.asia-southeast1.run.app/login)  
 > **Scope Note:** The live deployment currently implements the deterministic WHO/DGHS Dengue Triage & Hospital Referral layer (Node.js + PostgreSQL, synthetic data only). The climate-lagged forecasting (`LightGBM`), 5-day FEFO platelet optimization, and `SimPy` simulation components are the active next stages.
